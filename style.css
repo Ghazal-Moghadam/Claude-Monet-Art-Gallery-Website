@@ -1,0 +1,408 @@
+
+/* =====================================
+   1. General Settings
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("./Images/monet-background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: #DCEBE8;
+
+    color: #365B60;
+    font-family: Lalezar, sans-serif;
+    font-size: 20px;
+
+    margin: 20px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   2. Navigation Menu
+===================================== */
+
+.navbar {
+    background-color: rgba(35, 67, 75, 0.88);
+    color: #F0FAF8;
+
+    border: 1px solid rgba(205, 235, 230, 0.45);
+    border-radius: 18px;
+
+    padding: 18px;
+    text-align: center;
+
+    font-family: Lalezar, sans-serif;
+    font-size: 27px;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 0 5px 20px rgba(25, 55, 60, 0.20);
+}
+
+.navbar h2 {
+    margin: 0;
+    color: #D6F0E9;
+}
+
+.navbar a {
+    color: #E0F3F1;
+
+    font-family: Lalezar, sans-serif;
+    font-size: 27px;
+
+    padding: 8px 12px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: #9ADCCB;
+}
+
+
+/* =====================================
+   3. Glass Effect for Main Divs
+===================================== */
+
+body > div:not(.navbar) {
+    background-color: rgba(225, 245, 240, 0.30);
+
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 20px;
+
+    padding: 25px;
+    margin: 22px 0;
+
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+
+    box-shadow:
+        0 8px 30px rgba(20, 65, 60, 0.12),
+        inset 0 1px 2px rgba(255, 255, 255, 0.45);
+}
+
+
+/* =====================================
+   4. Headings
+===================================== */
+
+h1 {
+    color: #164F3D;
+
+    font-family: Impact, Lalezar, sans-serif;
+    font-size: 46px;
+
+    font-weight: normal;
+    text-align: center;
+}
+
+h2 {
+    color: #164F3D;
+
+    font-family: Titr, Lalezar, sans-serif;
+    font-size: 30px;
+
+    font-weight: normal;
+}
+
+h3 {
+    color: #164F3D;
+
+    font-family: Lalezar, sans-serif;
+    font-size: 25px;
+
+    font-weight: normal;
+}
+
+
+/* =====================================
+   5. Text and Links
+===================================== */
+
+p, li {
+    color: #365B60;
+
+    font-family: Lalezar, sans-serif;
+    font-size: 20px;
+
+    line-height: 2;
+}
+
+a {
+    color: #287C7B;
+
+    font-family: Lalezar, sans-serif;
+    font-size: 20px;
+
+    text-decoration: none;
+}
+
+a:hover {
+    color: #4EAA91;
+    text-decoration: underline;
+}
+
+.english-title {
+    font-family: Impact, sans-serif;
+    font-size: 48px;
+    letter-spacing: 2px;
+}
+
+
+/* =====================================
+   6. Images and Videos
+===================================== */
+
+img {
+    max-width: 100%;
+
+    border: 3px solid rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(35, 75, 80, 0.20);
+
+    margin: 8px;
+}
+
+video {
+    max-width: 100%;
+
+    border: 3px solid rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+}
+
+
+/* =====================================
+   7. Tables
+===================================== */
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+    text-align: center;
+
+    background-color: rgba(242, 250, 248, 0.82);
+
+    font-family: Lalezar, sans-serif;
+    font-size: 19px;
+
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #C3DEDA;
+    padding: 10px;
+}
+
+th {
+    background-color: rgba(191, 226, 219, 0.90);
+    color: #315F60;
+}
+
+
+/* =====================================
+   8. Forms
+===================================== */
+
+form {
+    background-color: rgba(221, 241, 235, 0.55);
+
+    padding: 20px;
+
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 16px;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+input {
+    padding: 8px;
+    margin: 5px;
+
+    border: 1px solid #79928F;
+    border-radius: 7px;
+
+    background-color: rgba(255, 255, 255, 0.85);
+
+    font-family: Lalezar, sans-serif;
+    font-size: 18px;
+}
+
+label {
+    font-family: Lalezar, sans-serif;
+    font-size: 19px;
+    color: #365B60;
+}
+
+
+/* =====================================
+   9. Horizontal Lines
+===================================== */
+
+hr {
+    width: 75%;
+    border: 1px solid #AFCFCB;
+}
+
+
+/* =====================================
+   10. About Page
+===================================== */
+
+.about-page #Facts {
+    background-color: rgba(210, 235, 245, 0.35);
+}
+
+.about-page #EarlyLife {
+    background-color: rgba(215, 239, 229, 0.35);
+}
+
+.about-page #Career {
+    background-color: rgba(205, 235, 231, 0.35);
+}
+
+.about-page #Style {
+    background-color: rgba(220, 239, 245, 0.35);
+}
+
+.about-page #Legacy {
+    background-color: rgba(215, 239, 224, 0.35);
+}
+
+
+/* =====================================
+   11. Contact Page
+===================================== */
+
+.contact-page > div:nth-of-type(2) {
+    background-color: rgba(210, 235, 245, 0.35);
+}
+
+.contact-page > div:nth-of-type(3) {
+    background-color: rgba(215, 239, 229, 0.35);
+}
+
+.contact-page > div:nth-of-type(4) {
+    background-color: rgba(205, 235, 231, 0.35);
+}
+
+.contact-page > div:nth-of-type(5) {
+    background-color: rgba(220, 239, 245, 0.35);
+}
+
+.contact-page > div:nth-of-type(6) {
+    background-color: rgba(215, 239, 224, 0.35);
+}
+
+.contact-page > div:nth-of-type(7) {
+    background-color: rgba(225, 242, 239, 0.40);
+}
+
+
+/* =====================================
+   12. Gallery Page
+===================================== */
+
+.gallery-page #Sunrise {
+    background-color: rgba(210, 235, 245, 0.35);
+}
+
+.gallery-page #Parasol {
+    background-color: rgba(215, 239, 229, 0.35);
+}
+
+.gallery-page #Haystacks {
+    background-color: rgba(205, 235, 231, 0.35);
+}
+
+.gallery-page #Cathedral {
+    background-color: rgba(220, 239, 245, 0.35);
+}
+
+.gallery-page #WaterLilies {
+    background-color: rgba(215, 239, 224, 0.35);
+}
+
+
+/* =====================================
+   13. Home Page
+===================================== */
+
+.home-page > div:not(.navbar) {
+    background-color: rgba(232, 247, 246, 0.35);
+}
+
+/* Different pastel glass colours for the Home page sections */
+.home-page > div:nth-of-type(2) {
+    background-color: rgba(210, 235, 245, 0.42);
+}
+
+.home-page > div:nth-of-type(3) {
+    background-color: rgba(205, 235, 231, 0.42);
+}
+
+.home-page > div:nth-of-type(4) {
+    background-color: rgba(215, 239, 224, 0.42);
+}
+
+.home-page > div:nth-of-type(5) {
+    background-color: rgba(220, 239, 245, 0.42);
+}
+
+.home-page p {
+    color: #365B60;
+}
+
+
+/* =====================================
+   14. Responsive Layout
+===================================== */
+
+@media (max-width: 700px) {
+    body {
+        margin: 10px;
+        background-attachment: scroll;
+    }
+
+    body > div:not(.navbar) {
+        padding: 16px;
+        margin: 14px 0;
+    }
+
+    .navbar {
+        padding: 12px 6px;
+    }
+
+    .navbar a {
+        display: inline-block;
+        padding: 5px;
+        font-size: 22px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    p, li {
+        font-size: 18px;
+    }
+
+    img, video {
+        max-width: 100%;
+        height: auto;
+    }
+}
